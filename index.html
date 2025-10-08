@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Live 3I/ATLAS Info</title>
+  <meta name="description" content="Real-time curated updates from authoritative sources about interstellar comet 3I/ATLAS.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class=".header">
+    <div class="wrap">
+      <h1>Live 3I/ATLAS Info</h1>
+      <p class="tagline">Credible, near real-time updates from NASA, ESA, observatories, and peer-reviewed preprints.</p>
+      <nav class="nav">
+        <a href="#latest">Latest</a>
+        <a href="#media">Media</a>
+        <a href="#talks">Talks</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="ticker" aria-label="Latest updates ticker">
+    <div id="ticker-track" class="ticker-track"></div>
+  </section>
+
+  <main class="wrap">
+    <section id="latest" class="card">
+      <h2>Latest Updates</h2>
+      <div id="updates" class="updates"></div>
+    </section>
+
+    <section id="media" class="card">
+      <h2>Featured Media</h2>
+      <ul class="media-list">
+        <li>
+          <a href="https://science.nasa.gov/solar-system/comets/3i-atlas/comet-3i-atlas-multimedia/" target="_blank" rel="noopener">NASA: 3I/ATLAS Multimedia</a>
+          <span class="source">science.nasa.gov</span>
+        </li>
+        <li>
+          <a href="https://noirlab.edu/public/news/" target="_blank" rel="noopener">NOIRLab / Gemini News</a>
+          <span class="source">noirlab.edu</span>
+        </li>
+        <li>
+          <a href="https://www.esa.int/Newsroom" target="_blank" rel="noopener">ESA Newsroom</a>
+          <span class="source">esa.int</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="talks" class="card">
+      <h2>Expert Talks & Lectures</h2>
+      <p>Curated discussions from scientists and institutions. New entries appear automatically as they’re published by trusted sources.</p>
+      <ul class="talks-list">
+        <li>
+          <a href="https://www.youtube.com/watch?v=-vzafaw0t08" target="_blank" rel="noopener">NASA: What We Know About Interstellar Comet 3I/ATLAS</a>
+          <span class="source">youtube.com (NASA)</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="about" class="card">
+      <h2>About</h2>
+      <p>This site auto-curates authoritative updates about interstellar comet 3I/ATLAS. Sources include NASA, ESA, NOIRLab/Gemini, and peer-reviewed or preprint servers (e.g., arXiv). Public front page is curated & clean; a private archive backs it up for future scaling.</p>
+      <p><strong>Contact:</strong> Add your email or contact form here.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>© <span id="year"></span> Live 3I/ATLAS Info</span>
+      <span>Updated automatically every ~10 minutes from trusted feeds.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
